@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oliviafy</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo">
+    <div class="logo-text">Oliviafy</div>
+</header>
+
+<div class="explicacao">
+   Bem-vindo ao Oliviafy, uma plataforma de streaming dedicada à cantora pop Olivia Isabel Rodrigo. Clique na capa de um álbum para expandir e visualizar suas músicas, escolha uma faixa e aproveite a experiência completa de ouvir suas faixas favoritas.
+</div>
+
+<main>
+
+<!-- Album SOUR -->
+<div class="album-container">
+    <label class="album" for="sour-toggle">
+        <img src="sour.jpg" alt="SOUR">
+        <div class="album-title">SOUR</div>
+    </label>
+    <input type="checkbox" id="sour-toggle" class="album-toggle">
+    <div class="musicas">
+        <ul>
+            <li>
+                <label for="song-brutal">1 - brutal</label>
+                <input type="radio" name="song" id="song-brutal">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">brutal - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/brutal.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-traitor">2 - traitor</label>
+                <input type="radio" name="song" id="song-traitor">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">traitor - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/traitor.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-drivers_license">3- drivers license</label>
+                <input type="radio" name="song" id="song-drivers_license">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">drivers license - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/drivers_license.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-1sf3sb">4 - 1 step forward, 3 steps back</label>
+                <input type="radio" name="song" id="song-1sf3sb">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">1 step forward, 3 steps back - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/1sf3sb.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-deja_vu">5 - deja vu</label>
+                <input type="radio" name="song" id="song-deja_vu">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">deja vu - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/deja_vu.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-good4u">6 - good 4 u</label>
+                <input type="radio" name="song" id="song-good4u">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">good 4 u - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/good4u.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-enough_for_you">7 - enough for you</label>
+                <input type="radio" name="song" id="song-enough_for_you">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">enough for you - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/enough_for_you.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-happier">8 - happier</label>
+                <input type="radio" name="song" id="song-happier">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">happier - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/happier.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-jealousy_jealousy">9 - jealousy, jealousy</label>
+                <input type="radio" name="song" id="song-jealousy_jealousy">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">jealousy, jealousy - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/jealousy_ jealousy.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-favorite_crime">10 - favorite crime</label>
+                <input type="radio" name="song" id="song-favorite_crime">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">favorite crime - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/favorite_crime.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-hope_ur_ok">11 - hope ur ok</label>
+                <input type="radio" name="song" id="song-hope_ur_ok">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="sour.jpg" alt="SOUR">
+                    <div class="song-title">hope ur ok - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/hoper_ur_ok.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<!-- Album GUTS -->
+<div class="album-container">
+    <label class="album" for="guts-toggle">
+        <img src="guts.jpg" alt="GUTS">
+        <div class="album-title">GUTS</div>
+    </label>
+    <input type="checkbox" id="guts-toggle" class="album-toggle">
+    <div class="musicas">
+        <ul>
+            <li>
+                <label for="song-allamerican">1 - all-american bitch</label>
+                <input type="radio" name="song" id="song-allamerican">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">all-american bitch - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/all_american_bitch.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-badidea">2 - bad idea right?</label>
+                <input type="radio" name="song" id="song-badidea">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">bad idea right? - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/bad_idea_right.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-vampire">3 - vampire</label>
+                <input type="radio" name="song" id="song-vampire">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">vampire - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/vampire.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-lacy">4 - lacy</label>
+                <input type="radio" name="song" id="song-lacy">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">lacy - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/lacy.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-ballad">5 - ballad of a homeschooled girl</label>
+                <input type="radio" name="song" id="song-ballad">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">ballad of a homeschooled girl - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/ballad_of_a_homescholed_girl.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-making">6 - making the bed</label>
+                <input type="radio" name="song" id="song-making">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">making the bed - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/making_the_bad.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-gethimback">7 - get him back!</label>
+                <input type="radio" name="song" id="song-gethimback">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">get him back! - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/get_him_back.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-loveis">8 - love is embarrassing</label>
+                <input type="radio" name="song" id="song-loveis">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">love is embarrassing - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/love_is_embarassing.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-logical">9 - logical</label>
+                <input type="radio" name="song" id="song-logical">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">logical - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/logical.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-pretty">10 - pretty isn’t pretty</label>
+                <input type="radio" name="song" id="song-pretty">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">pretty isn’t pretty - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/pretty_isnt_pretty.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+            <li>
+                <label for="song-teenage">11 - teenage dream</label>
+                <input type="radio" name="song" id="song-teenage">
+                <div class="overlay">
+                    <label class="close" for="song-none">&times;</label>
+                    <img src="guts.jpg" alt="GUTS">
+                    <div class="song-title">teenage dream - Olivia Rodrigo</div>
+                    <audio controls autoplay>
+                        <source src="songs/teenage_dream.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+<input type="radio" name="song" id="song-none" checked>
+
+<footer>
+    © 2025 - Projeto simples de uma única página utilizando apenas HTML CSS totalmente responsivo de Israel Levy.
+  </footer>
+
+</main>
+
+</body>
+</html>

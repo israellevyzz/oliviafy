@@ -1,0 +1,158 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background: url("fundo.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+header {
+    background: rgba(0,0,0,0.8);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header img {
+    height: 45px;
+}
+header .logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #867fc2;
+}
+.explicacao {
+    font-size: 18px;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px auto;
+    max-width: 90%;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 30px 20px;
+}
+.album-container {
+    width: 250px;
+}
+.album {
+    cursor: pointer;
+}
+.album img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+.album-title {
+    text-align: center;
+    padding: 8px;
+    margin-top: -10px;
+    background: rgba(0,0,0,1);
+    border-radius: 0 0 12px 12px;
+}
+input.album-toggle {
+    display: none;
+}
+.musicas {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+}
+input.album-toggle:checked ~ .musicas {
+    max-height: 1500px;
+    background: #867fc2;
+    padding: 10px 0;
+    border-radius: 10px;
+}
+.musicas ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.musicas li {
+
+    padding: 8px;
+    border-bottom: 1px solid #333;
+}
+.musicas li label {
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+}
+.overlay {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.overlay img {
+    width: 300px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.overlay audio {
+    width: 80%;
+    margin-bottom: 10px;
+}
+.overlay label.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #fff;
+}
+.overlay .song-title {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: white;
+}
+input[type=radio] {
+    display: none;
+}
+input[type=radio]:checked + .overlay {
+    display: flex;
+}
+audio::-webkit-media-controls-play-button,
+audio::-webkit-media-controls-pause-button {
+    background-color: white;   /* botão play/pause verde */
+    border-radius: 50%;
+}
+audio::-webkit-media-controls-timeline {
+    background-color: #867fc2;  /* barra de progresso */
+    border-radius: 5px;
+}
+audio::-webkit-media-controls-panel {
+    background-color: #867fc2; /* painel escuro */
+    border-radius: 8px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+  }
